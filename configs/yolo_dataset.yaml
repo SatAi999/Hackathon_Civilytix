@@ -1,0 +1,11 @@
+# Path to your dataset
+path: data/yolo_dataset  # relative to current folder
+
+train: images/train
+val: images/val
+test: images/test  # optional
+
+# Class names
+names:
+  0: pothole
+
